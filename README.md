@@ -1,20 +1,24 @@
-- Hi, I’m @AmodaHegde
+## Hi, I’m @AmodaHegde 👋
 
-- Exp: Ex-ASE @Synamedia, Ex-Founding Engineer @LegalLawGuru
-- 
-- Skills:
-- Software Engineering: Python, JavaScript, TypeScript, FastAPI, React, PostgreSQL, MySQL, HTML, CSS, REST APIs
-- Data Engineering & Analytics: SQL, Python, Databricks, Snowflake, Apache Spark, Hadoop, HDFS, Airflow, DeltaLake, Apache Iceberg, PowerBI, Excel, Kafka
-- Infrastructure: AWS - IAM, EC2, EKS, EMR, S3, DynamoDB, Aurora, SagemakerAI, Bedrock, CloudWatch
-- AIML: Pandas, Scikit-Learn, NumPy, Supervised, Unsupervised Learning, Regression, Classification, Clustering, LLMs, MLFlow, DVC
+### Experience
+- Former Associate Software Engineer at Synamedia (Feb 2025 – Jul 2026)
+- Former Founding Engineer at LegalLawGuru
 
-- Edu: M.E. in CSE @MIT Manipal
-- 
-- I’m currently building Data pipelines, AI Infra & Full Stack Appplications @MAHE Manipal.
-- I’m currently learning how distributed storage systems work (GFS).
-- HMU on amodahegde@gmail.com
+### Skills
+- **Software Engineering:** Python, JavaScript, TypeScript, FastAPI, React, PostgreSQL, MySQL, HTML, CSS, REST APIs
+- **Data Engineering & Analytics:** SQL, Databricks, Snowflake, Apache Spark, Hadoop, HDFS, Airflow, Delta Lake, Apache Iceberg, Power BI, Excel, Kafka
+- **Cloud & Infrastructure:** AWS IAM, EC2, EKS, EMR, S3, DynamoDB, Aurora, SageMaker, Bedrock, CloudWatch
+- **AI/ML:** Pandas, NumPy, scikit-learn, supervised and unsupervised learning, regression, classification, clustering, LLMs, MLflow, DVC
 
-<!---
-AmodaHegde/AmodaHegde is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Education
+- M.E. in Computer Science and Engineering, MIT Manipal
+
+I’m currently building data pipelines, AI infrastructure, and full-stack applications at MAHE Manipal.  
+I’m also learning how distributed storage systems work, starting with GFS.
+
+📫 Reach me at [amodahegde@gmail.com](mailto:amodahegde@gmail.com)
+🔗 [LinkedIn](https://www.linkedin.com/AmodaHegde)
+
+<!--
+AmodaHegde/AmodaHegde is a special repository because its README.md appears on your GitHub profile.
+-->
