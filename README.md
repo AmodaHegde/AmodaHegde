@@ -12,6 +12,7 @@
 
 ### Education
 - M.E. in Computer Science and Engineering, MIT Manipal
+- B.E. in Information Science and Engineering, RNSIT Bengaluru
 
 I’m currently building data pipelines, AI infrastructure, and full-stack applications at MAHE Manipal.  
 I’m also learning how distributed storage systems work, starting with GFS.
